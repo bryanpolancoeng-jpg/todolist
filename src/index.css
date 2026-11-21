@@ -1,0 +1,46 @@
+:root {
+  --ink: #1b1d29;
+  --muted: #6a6f85;
+  --bg: #f4f5fa;
+  --surface: #ffffff;
+  --line: #dfe1ec;
+  --accent: #4f46e5;
+  --accent-strong: #3d35c7;
+  --accent-soft: #eceaff;
+  --danger: #c0392b;
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eceef8;
+    --muted: #9ba0b8;
+    --bg: #14151d;
+    --surface: #1d1f2b;
+    --line: #2f3243;
+    --accent: #7c75ff;
+    --accent-strong: #958fff;
+    --accent-soft: #272546;
+    --danger: #ff8a7a;
+  }
+
+  .nueva button {
+    color: #10111a;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--bg);
+}
