@@ -60,7 +60,7 @@ function App() {
   return (
     <main className="app">
       <header className="app__header">
-        <h1>Mis tareas</h1>
+        <h1>Seccion de tareas :D</h1>
         <p>Organiza lo que tienes pendiente y márcalo cuando lo termines.</p>
       </header>
 
@@ -74,7 +74,7 @@ function App() {
           autoFocus
         />
         <button type="submit" disabled={!texto.trim()}>
-          Agregar
+          Guardar
         </button>
       </form>
 
